@@ -1,5 +1,5 @@
 {
-  "build": 10,
-  "apk": "https://raw.githubusercontent.com/samiresa/c25k-companion-releases/main/C25K-Companion-10.apk",
-  "notes": "Starting presets (including Whole body, 3 days a week) and sharing your machine setup."
+  "build": 12,
+  "apk": "https://raw.githubusercontent.com/samiresa/c25k-companion-releases/main/C25K-Companion-12.apk",
+  "notes": "Works with large text sizes."
 }
